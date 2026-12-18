@@ -1,0 +1,215 @@
+{
+  "skills": {
+    "breakdown": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "1e36924ab982f0112fd7a661d0d92b6fad3d9585012b1181f7bd63a61b88d47a",
+      "skillPath": "skills/breakdown/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
+    "dan-koe": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "524cb4933923159ae7515aec7dead485f5e9ff192fad01620ec0bf5400dc2c5b",
+      "skillPath": "skills/dan-koe/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
+    "graph": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "92926d98e6cdd13dbe2094333aac9ac24ccf4623284af98aaa27dd55e0dfdeda",
+      "skillPath": "skills/graph/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
+    "kurzgesagt": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "0b1f5c9ba85120778aba5cd3c2b5007d73b595e82b3ef1add9b2098ad1e7a8f8",
+      "skillPath": "skills/kurzgesagt/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
+    "map-route": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "ecd929932a8b3377d431809d798479924f38086078fdf3e26f0f9549014fbaf6",
+      "skillPath": "skills/map-route/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
+    "minecraft": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "f9f0677a6d8466b4296ffba0db7f445a0ebf7295ae197a4cf4ea38d31361afd5",
+      "skillPath": "skills/minecraft/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
+    "minimalistic-graphics": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "1e6490a7d51fc0274466f4b4e2469985a2a82732625f8228dee4d2f6e0e3e3f4",
+      "skillPath": "skills/minimalistic-graphics/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
+    "ps2": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "f9156194d864711234757a9b2888135721892ada6538061490360c6704a39602",
+      "skillPath": "skills/ps2/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
+    "roblox": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "3675e8196a3591e7ca6a74d4619be0b9a930e1e61120342ac0c2ac7d46b1ee7c",
+      "skillPath": "skills/roblox/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
+    "roblox-animation": {
+      "commit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "computedHash": "71c3786ac65164d2fef04a35bfa1132e43db3956574eeceb531139158bc6e93b",
+      "skillPath": "roblox-animation/SKILL.md",
+      "source": "nonlooped/roblox-suite",
+      "sourceType": "github"
+    },
+    "roblox-audio": {
+      "commit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "computedHash": "ae4f002a7daa281e54573d76ac3736861d2f2c0f0dde02d36b9785f848a0d87a",
+      "skillPath": "roblox-audio/SKILL.md",
+      "source": "nonlooped/roblox-suite",
+      "sourceType": "github"
+    },
+    "roblox-audit": {
+      "commit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "computedHash": "e819c7f684baed323a3db55db20024ec09bf0d2653bcf5ce137d262483c62d79",
+      "skillPath": "roblox-audit/SKILL.md",
+      "source": "nonlooped/roblox-suite",
+      "sourceType": "github"
+    },
+    "roblox-core": {
+      "commit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "computedHash": "0d01e9b73ea0bfec14adabb015052d49c84e543280ec845e6d61f2b90a22770d",
+      "skillPath": "roblox-core/SKILL.md",
+      "source": "nonlooped/roblox-suite",
+      "sourceType": "github"
+    },
+    "roblox-datastores": {
+      "commit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "computedHash": "fbaf2a3f20115fb0a840e4a6c5a66f7ed8e81aaccfd87de80de5f6be74af7776",
+      "skillPath": "roblox-datastores/SKILL.md",
+      "source": "nonlooped/roblox-suite",
+      "sourceType": "github"
+    },
+    "roblox-gamepasses": {
+      "commit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "computedHash": "970622d20f0d02d09f5bdefccd2ae4e2d790a58f9382777797f57cd443951aab",
+      "skillPath": "roblox-gamepasses/SKILL.md",
+      "source": "nonlooped/roblox-suite",
+      "sourceType": "github"
+    },
+    "roblox-mcp": {
+      "commit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "computedHash": "4d38f7923fd5c5c87428fcf7f549c7139ba8c52dfc8043dde662600e73a5cf68",
+      "skillPath": "roblox-mcp/SKILL.md",
+      "source": "nonlooped/roblox-suite",
+      "sourceType": "github"
+    },
+    "roblox-networking": {
+      "commit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "computedHash": "cf5eed4e06e8cd10f85bfe070d2ad5448b7e4526542b670a1175606a69b32801",
+      "skillPath": "roblox-networking/SKILL.md",
+      "source": "nonlooped/roblox-suite",
+      "sourceType": "github"
+    },
+    "roblox-npcs": {
+      "commit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "computedHash": "68f901bc0d9aa9ddabfccd508bb6016289f6b4c97a9032b7b3050f0096c9c3e7",
+      "skillPath": "roblox-npcs/SKILL.md",
+      "source": "nonlooped/roblox-suite",
+      "sourceType": "github"
+    },
+    "roblox-open-cloud": {
+      "commit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "computedHash": "92cc37ad847522894431505729280887e40000347b484b1ad4aac62a12568e04",
+      "skillPath": "roblox-open-cloud/SKILL.md",
+      "source": "nonlooped/roblox-suite",
+      "sourceType": "github"
+    },
+    "roblox-physics": {
+      "commit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "computedHash": "ef31b42d6141c05cb3f05b90608759c9667866b1a605ec4cc8c5b7166377057a",
+      "skillPath": "roblox-physics/SKILL.md",
+      "source": "nonlooped/roblox-suite",
+      "sourceType": "github"
+    },
+    "roblox-rojo": {
+      "commit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "computedHash": "294daa1f8a1757b08b77a4a63efc0e1fc753d06e93ab7002aba501545baeff33",
+      "skillPath": "roblox-rojo/SKILL.md",
+      "source": "nonlooped/roblox-suite",
+      "sourceType": "github"
+    },
+    "roblox-teleport": {
+      "commit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "computedHash": "eacd3f49a70b4b784646463a62613310e33903a12cc3183a0efce80ad6a0209a",
+      "skillPath": "roblox-teleport/SKILL.md",
+      "source": "nonlooped/roblox-suite",
+      "sourceType": "github"
+    },
+    "roblox-testing": {
+      "commit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "computedHash": "9b937bff8f62dddc58f8bcc4f68a4ca5b554fb2686cdad6d4069f1cc2d47855b",
+      "skillPath": "roblox-testing/SKILL.md",
+      "source": "nonlooped/roblox-suite",
+      "sourceType": "github"
+    },
+    "roblox-user-interfaces": {
+      "commit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "computedHash": "38300576e7ffc9774fb549a6d6aebc0113e0ca10e3469c9c1d189e7ded524adb",
+      "skillPath": "roblox-user-interfaces/SKILL.md",
+      "source": "nonlooped/roblox-suite",
+      "sourceType": "github"
+    },
+    "roblox-vfx": {
+      "commit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "computedHash": "1bd72ee8e74213124e6b92b80eee86d096e1f9cb5ca94986efefd45380a95f11",
+      "skillPath": "roblox-vfx/SKILL.md",
+      "source": "nonlooped/roblox-suite",
+      "sourceType": "github"
+    },
+    "sims": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "1e79b888602c898311df72090b5c3e0c5c3d276de0fc09fd2fc704b9b10f7e90",
+      "skillPath": "skills/sims/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
+    "stick-figure": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "f171689399948f42119fa6ab41af301896af1c2ad317ba8ffbf592a61c645fb6",
+      "skillPath": "skills/stick-figure/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
+    "vox": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "e015ac957aac3525aaa1cca0073b07534f6d1ec30cf5a58fe3aa9898a3909206",
+      "skillPath": "skills/vox/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
+    "zach-3d-films": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "3463dc049c4fa1b69678bbbd3f0e31854c7d02ebb6aadd9dcb82c7c7c2a9c35b",
+      "skillPath": "skills/zach-3d-films/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
+    "zach-d-films": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "621456c67eee23dd30c8354a9396e0c3dc6adfdf47bcea7900992c173b30ea13",
+      "skillPath": "skills/zach-d-films/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
